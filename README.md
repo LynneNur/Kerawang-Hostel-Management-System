@@ -5,4 +5,4 @@
 Developed as part of a collaborative university project.
 
 Original Repository:
-https://github.com/yourfriend/KerawangHostelManagement
+https://github.com/aliyasyazwani/KerawangHostelManagement
